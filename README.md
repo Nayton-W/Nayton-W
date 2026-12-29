@@ -1,50 +1,73 @@
-## Ola eu sou Nayton Willian!
 <div align="center">
-  <a href="https://github.com/Nayton-W">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nayton-W&show_icons=true&theme=neon&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nayton-W&layout=compact&langs_count=7&theme=neon"/>
+
+# Nayton Willian
+
+### Desenvolvedor · ADS · Barretos/SP
+
+Construindo produtos web, jogos e experiências interativas com código limpo e evolução constante.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayton-willian-da-silva-)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/HallSamaoficial)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_nayton.hall)
+
 </div>
 
-## Technology Stack
-<div style="display: inline_block",width: 100% ; align="center"><br>
-  <img align="center" alt="Nayton-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  
-  <img align="center" alt="Nayton-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Nayton-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Nayton-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Nayton-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Nayton-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
+---
+
+## Sobre mim
+
+- 🎓 Graduado em **Análise e Desenvolvimento de Sistemas (ADS)**
+- 💻 Foco em **desenvolvimento web, interfaces modernas e jogos**
+- 🎮 Criador do **Nero Online**, MMORPG 2.5D anime dark em evolução
+- 🌱 Aprendendo e evoluindo um pouco a cada dia, construindo projetos reais
+
+## Projeto em destaque
+
+### ⚔️ [Nero Online](https://github.com/Nayton-W/Nero-Onilne)
+
+MMORPG 2.5D anime dark estilo Legend Online/Wartune: cidade explorável com NPCs, pódios dos Top 1/2/3, batalha em formação com skills nomeadas por classe, 25 skins, 10 sylphs, 35 montarias, asas equipáveis, títulos, fama e FC realista.
+
+`TypeScript` · `React` · `Canvas 2.5D` · `SQLite`
+
+## Outros projetos
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [FinancasApp](https://github.com/Nayton-W/FinancasApp) | Aplicação de finanças | JavaScript |
+| [Lista--Nero](https://github.com/Nayton-W/Lista--Nero) | Lista de tarefas completa | JavaScript |
+| [ConversordeMoedas](https://github.com/Nayton-W/ConversordeMoedas) | Conversor de moedas | Python |
+| [quiz](https://github.com/Nayton-W/quiz) | Quiz de vários assuntos | JavaScript |
+| [Menu-de-Operacoes](https://github.com/Nayton-W/Menu-de-Operacoes) | Menu de operações | C# |
+
+## Stack
+
+<div align="center">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
 </div>
- <hr>
- </hr>
 
-<br/>
-<br/>
-<div style="width: 100%"; align="center">
-  <a href="https://github.com/Nayton-W/Nayton-W/blame/main/terminal.svg">
-    <img src="terminal.svg" style="width: 600px; height: 400px;" alt="Svg source">
-  </a>
+## GitHub Stats
+
+<div align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Nayton-W&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nayton-W&layout=compact&langs_count=7&theme=tokyonight" alt="Top Linguagens" />
+
 </div>
- <hr>
- </hr>
- <div style="width: 100%"; align="center">
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=Nayton-W&theme=neon&date_format=M%20j%5B%2C%20Y%5D"/>
+
+---
+
+<div align="center">
+
+*Em busca de conhecimento — um projeto de cada vez.* 🚀
+
 </div>
- <hr>
- </hr>
-<div>
-
-  ## Social
- <div style="width: 100%"; align="center"> 
-  <a href = "mailto:naytonwillian23@outlok.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/nayton-willian-da-silva-" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://www.facebook.com/HallSamaoficial" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank"></a> 
- <hr>
- </hr>
-</div>
-</br>
-</br>
-<p align="center">   <img alingn="center" src="https://profile-counter.glitch.me/Nayton-W/count.svg" /></p></div></br>
-
-
-

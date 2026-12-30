@@ -80,12 +80,16 @@ const cacador = {
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Nayton-W&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nayton-W&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Top Linguagens" />
+![GitHub](https://img.shields.io/badge/GitHub-Nayton--W-7b2fff?style=for-the-badge&logo=github&logoColor=white)
+![Repositórios](https://img.shields.io/badge/Reposit%C3%B3rios-24%2B-2a0a5e?style=for-the-badge&logo=github&logoColor=white)
+![Rank](https://img.shields.io/badge/Rank-MONARCA-%F0%9F%91%91-gold?style=for-the-badge)
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nayton-W&theme=tokyonight&hide_border=true" alt="Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nayton-W&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividade" />
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 
 </div>
 

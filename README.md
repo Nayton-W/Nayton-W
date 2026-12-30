@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3a0ca3,100:00f5d4&height=220&section=header&text=NAYTON%20WILLIAN&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DESENVOLVEDOR%20%7C%20ADS%20%7C%20BARRETOS-SP&descAlignY=58&descSize=16&animation=fadeIn" alt="Nayton Willian" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=720&lines=Construindo+o+God+Nero+%F0%9F%91%91;Hack+and+slash+3D+dark;Web+%7C+Jogos+%7C+Interfaces+din%C3%A2micas;Evoluindo+um+projeto+de+cada+vez+%F0%9F%9A%80)](https://github.com/Nayton-W)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=720&lines=ERGAM-SE+%F0%9F%91%91;Construindo+o+God+Nero;Rank+E+at%C3%A9+MONARCA;Evoluindo+um+projeto+de+cada+vez+%F0%9F%9A%80)](https://github.com/Nayton-W)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayton-willian-da-silva-)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/HallSamaoficial)
@@ -20,7 +20,9 @@ const nayton = {
   nome: "Nayton Willian",
   formacao: "Análise e Desenvolvimento de Sistemas (ADS)",
   cidade: "Barretos/SP",
-  foco: ["Desenvolvimento Web", "Jogos", "Interfaces Dinâmicas"],
+  foco: ["Jogos", "Hack and Slash 3D", "Interfaces Dinâmicas"],
+  rank: "MONARCA 👑",
+  classe: "Necromante das Sombras",
   projetoAtual: "God Nero — hack and slash 3D dark",
   status: "Em busca de conhecimento, evoluindo a cada dia 🚀",
 };
@@ -34,7 +36,11 @@ const nayton = {
 
 </div>
 
-**God Nero** — hack and slash 3D dark original: Cidade das Sombras explorável, classificação de caçador, 12 portais/dungeons, 6 arenas e 4 modos de batalha, **43 equipamentos que mudam a forma do personagem · 6 classes · Legião de sombras · guildas · ranking · moeda Neropod (NP)**.
+> **[SISTEMA]** Novo jogador detectado. Missão: tornar-se o Monarca.
+
+**God Nero** — hack and slash 3D dark original, temática de caçadores e portais: Cidade das Sombras explorável, **classificação E → MONARCA**, janelas do Sistema, missões diárias, 12 portais/dungeons, 6 arenas e 4 modos, **Legião de sombras extraídas dos chefões · 43 equipamentos · 6 classes · guildas · ranking nacional · Neropod (NP)**.
+
+*"Ergam-se."* 👑💜
 
 `TypeScript` · `React` · `Three.js 3D` · `SQLite`
 

@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05010f,50:2a0a5e,100:7b2fff&height=240&section=header&text=GOD%20NERO&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=NAYTON%20WILLIAN%20%7C%20MONARCA%20DAS%20SOMBRAS&descAlignY=58&descSize=15&animation=fadeIn" alt="God Nero" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2400&pause=800&color=B388FF&center=true&vCenter=true&width=760&lines=%5BSISTEMA%5D+Novo+jogador+detectado;God+Nero+v3.1.0+%E2%9C%A8;Chibi+Asa+de+Cristal+Anime;Rank+E+%E2%86%92+MONARCA+%F0%9F%91%91)](https://github.com/Nayton-W)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2400&pause=800&color=B388FF&center=true&vCenter=true&width=760&lines=%5BSISTEMA%5D+Novo+jogador+detectado;God+Nero+v4.0.0+%E2%9C%A8;Chibi+Asa+de+Cristal+Anime;Rank+E+%E2%86%92+MONARCA+%F0%9F%91%91)](https://github.com/Nayton-W)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayton-willian-da-silva-)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/HallSamaoficial)
@@ -22,7 +22,7 @@ const cacador = {
   classe: "Domador · Ladino · Cavaleiro · Mago · Sacerdote · Guarda-Florestal",
   formacao: "Análise e Desenvolvimento de Sistemas (ADS)",
   base: "Cidade Pastel — Barretos/SP",
-  build: "God Nero v3.1.0 — chibi 2D pastel, Asa de Cristal versão anime ✨",
+  build: "God Nero v4.0.0 — chibi 2D pastel, Asa de Cristal versão anime ✨",
   missaoDiaria: "Evoluir um projeto de cada vez",
 };
 ```
@@ -41,10 +41,12 @@ const cacador = {
 
 > **[SISTEMA]** Missão secreta aceita: tornar-se o Monarca.
 
-**God Nero v3.1.0** — MMORPG chibi 2D pastel original, estilo Asa de Cristal versão anime, com referências remodeladas aos animes lendários:
+**God Nero v4.0.0** — MMORPG chibi 2D pastel original, estilo Asa de Cristal versão anime, com referências remodeladas aos animes lendários:
 
-- 👥 **Online:** login, escolha de servidor e criação de personagens (nome, classe, visual, foto e moldura) — cada jogador com save isolado
-- 🗺️ **5 mapas** andáveis: Cidade Pastel, Capital Sombria, Reino de Gelo, Reino de Fogo e Floresta Sombria, com NPCs, monstros e BOSS 👑 em cada um
+- 👥 **Online:** login premium, escolha de servidor, criação de personagens e tutorial guiado — cada jogador com save isolado
+- 📖 **História em 6 capítulos** com cutscenes, NPCs com diálogo/presente, evento diário e ranking de jogadores
+- 🎰 **Gacha** de skins/montarias · 🔊 sons e música por mapa
+- 🗺️ **5 mapas expandidos com câmera**, clean e clicar-para-andar: Cidade Pastel, Capital Sombria, Reino de Gelo, Reino de Fogo e Floresta Sombria, com NPCs, monstros e BOSS 👑
 - ⚔️ **Batalha manual** estilo Dungeon Hunter + Asa de Cristal: ataque, skills com cooldown, companheiros, chefes insanos em 3 fases e PvP insano
 - ✨ **24 skins** anime originais · **8 sets** épicos fraco → melhor · **21 montarias** · criaturas equipáveis e upáveis
 - 🏆 Nível e título até **200**, drop hard por raridade, guildas, ranking, dungeons pra escolher e Painel MOD
@@ -82,7 +84,7 @@ const cacador = {
 ![GitHub](https://img.shields.io/badge/GitHub-Nayton--W-7b2fff?style=for-the-badge&logo=github&logoColor=white)
 ![Repositórios](https://img.shields.io/badge/Reposit%C3%B3rios-24%2B-2a0a5e?style=for-the-badge&logo=github&logoColor=white)
 ![Rank](https://img.shields.io/badge/Rank-MONARCA-%F0%9F%91%91-gold?style=for-the-badge)
-![God Nero](https://img.shields.io/badge/God%20Nero-v3.1.0-ff7ac8?style=for-the-badge)
+![God Nero](https://img.shields.io/badge/God%20Nero-v4.0.0-ff7ac8?style=for-the-badge)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
